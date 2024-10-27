@@ -1,7 +1,6 @@
-// src/components/layout/Navbar.jsx
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import viteLogo from "/vite.svg";
+import fidelityLogo from "/fidelity.svg";
 
 function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,19 +28,26 @@ function Navbar() {
         <div className="flex justify-between h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
-              <img className="h-8 w-auto" src={viteLogo} alt="Logo" />
-              <span className="ml-2 text-xl font-semibold text-gray-900">
+              <img className="h-8 w-auto" src={fidelityLogo} alt="Logo" />
+              <div
+                className="inline-block font-sans text-4xl font-bold tracking-tight"
+                style={{
+                  color: "#5aa832",
+                  transform: "skew(-10deg)",
+                  letterSpacing: "-0.02em",
+                }}
+              >
                 FinTeach
-              </span>
+              </div>
             </div>
 
             <div className="hidden sm:ml-6 sm:flex sm:space-x-8">
-              <NavLink to="/">Home</NavLink>
               <NavLink to="/dashboard">Dashboard</NavLink>
               <NavLink to="/retirement">Retirement</NavLink>
               <NavLink to="/income-expenses">Income/Expenses</NavLink>
               <NavLink to="/educationresources">Education Resources</NavLink>
-              <NavLink to="/PlaidDemo">Plaid Demo</NavLink>
+              <NavLink to="/plaid-demo">Plaid Demo</NavLink>
+              <NavLink to="/settings">Settings</NavLink>
             </div>
           </div>
 
@@ -77,6 +83,8 @@ function Navbar() {
             <NavLink to="/retirement">Retirement</NavLink>
             <NavLink to="/income-expenses">Income/Expenses</NavLink>
             <NavLink to="/educationresources">Education Resources</NavLink>
+            <NavLink to="/plaid-demo">Plaid Demo</NavLink>
+            <NavLink to="/settings">Settings</NavLink>
           </div>
         </div>
       )}
