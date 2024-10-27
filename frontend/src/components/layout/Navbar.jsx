@@ -1,7 +1,6 @@
-// src/components/layout/Navbar.jsx
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import viteLogo from "/fidelity.svg"; // Adjust path if needed
+import fidelityLogo from "/fidelity.svg";
 
 function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -29,12 +28,12 @@ function Navbar() {
         <div className="flex justify-between h-16">
           <div className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
-              <img className="h-8 w-auto" src={viteLogo} alt="Logo" />
+              <img className="h-8 w-auto" src={fidelityLogo} alt="Logo" />
               <div
                 className="inline-block font-sans text-4xl font-bold tracking-tight"
                 style={{
-                  color: "#5aa832", // Fidelity's signature green color
-                  transform: "skew(-10deg)", // Slight forward slant
+                  color: "#5aa832",
+                  transform: "skew(-10deg)",
                   letterSpacing: "-0.02em",
                 }}
               >
@@ -48,10 +47,8 @@ function Navbar() {
               <NavLink to="/retirement">Retirement</NavLink>
               <NavLink to="/income-expenses">Income/Expenses</NavLink>
               <NavLink to="/educationresources">Education Resources</NavLink>
-              <NavLink to="/PlaidDemo">Plaid Demo</NavLink>
+              <NavLink to="/plaid-demo">Plaid Demo</NavLink>
               <NavLink to="/settings">Settings</NavLink>
-              <NavLink to="/login">Login</NavLink>
-
             </div>
           </div>
 
@@ -87,6 +84,7 @@ function Navbar() {
             <NavLink to="/retirement">Retirement</NavLink>
             <NavLink to="/income-expenses">Income/Expenses</NavLink>
             <NavLink to="/educationresources">Education Resources</NavLink>
+            <NavLink to="/plaid-demo">Plaid Demo</NavLink>
             <NavLink to="/settings">Settings</NavLink>
           </div>
         </div>
